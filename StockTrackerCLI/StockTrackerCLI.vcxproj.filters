@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{f0c9cef0-13c3-4c16-a99a-497da9c0bf64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="InputParser">
+      <UniqueIdentifier>{38fdd793-9fd7-4221-9486-69d9b1ebe7a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RequestHandler">
+      <UniqueIdentifier>{5465910f-a934-4c79-8fb4-d61f8c959d46}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="InputParser.cpp">
+      <Filter>InputParser</Filter>
+    </ClCompile>
+    <ClCompile Include="RequestHandler.cpp">
+      <Filter>RequestHandler</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="InputParser.h">
+      <Filter>InputParser</Filter>
+    </ClInclude>
+    <ClInclude Include="RequestHandler.h">
+      <Filter>RequestHandler</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

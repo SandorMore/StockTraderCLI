@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StockTrackerCLI.vcxproj" Id="364793c5-6ca5-43e1-915b-6f8754bcc364" />
+</Solution>
